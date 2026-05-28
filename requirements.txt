@@ -1,0 +1,26 @@
+# --- AI & Orchestration (LangChain & LangGraph) ---
+langchain>=0.2.0
+langchain-core>=0.2.0
+langchain-google-genai>=1.0.0
+langgraph>=0.0.69
+
+# --- Vector Database & RAG ---
+langchain-chroma>=0.1.1
+chromadb>=0.5.0
+
+# --- Model Context Protocol (MCP) & Data Engine ---
+mcp>=0.1.0
+fastmcp>=0.1.0
+duckdb>=1.0.0
+
+# --- Backend API (FastAPI) ---
+fastapi>=0.111.0
+uvicorn>=0.30.0
+pydantic>=2.7.0
+python-dotenv>=1.0.1
+
+# --- Frontend UI (Streamlit) & Data Visualization ---
+streamlit>=1.35.0
+requests>=2.32.0
+pandas>=2.2.2
+plotly>=5.22.0
